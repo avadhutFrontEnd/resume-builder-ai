@@ -406,45 +406,58 @@ export function DashboardPage() {
 
           <div aria-hidden className="h-6 w-px shrink-0 bg-gray-200 lg:hidden dark:bg-gray-700" />
 
-          <div className="flex min-w-0 flex-1 gap-x-4 self-stretch lg:gap-x-6">
-            <form action="#" method="GET" className="grid flex-1 grid-cols-1">
-              <input
-                name="search"
-                placeholder="Search"
-                aria-label="Search"
-                className="col-start-1 row-start-1 block size-full rounded-md border-0 bg-transparent pl-8 text-base text-gray-900 outline-none placeholder:text-gray-400 focus:ring-0 sm:text-sm/6 dark:text-gray-100 dark:placeholder:text-gray-500"
-              />
-              <MagnifyingGlassIcon
+          <div className="flex min-w-0 flex-1 items-center justify-between gap-4 self-stretch sm:gap-6 lg:gap-8">
+            <form
+              action="#"
+              method="GET"
+              className="group relative flex min-w-0 max-w-lg flex-1 items-center"
+            >
+              <label htmlFor="dashboard-search" className="sr-only">
+                Search
+              </label>
+              <div
+                className="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-3.5"
                 aria-hidden
-                className="pointer-events-none col-start-1 row-start-1 size-5 self-center text-gray-400"
+              >
+                <MagnifyingGlassIcon className="size-5 shrink-0 text-gray-400 transition group-focus-within:text-purple-600 dark:text-slate-400 dark:group-focus-within:text-purple-300" />
+              </div>
+              <input
+                id="dashboard-search"
+                name="search"
+                type="search"
+                placeholder="Search resumes, templates..."
+                className="block w-full rounded-xl border border-gray-200 bg-white py-2.5 pr-4 pl-11 text-sm text-gray-900 shadow-sm outline-none ring-1 ring-black/5 transition placeholder:text-gray-400 hover:border-gray-300 hover:bg-gray-50 focus:border-purple-500 focus:bg-white focus:shadow-md focus:shadow-purple-500/10 focus:ring-2 focus:ring-purple-500/20 dark:border-slate-500/50 dark:bg-slate-950/80 dark:text-slate-100 dark:shadow-[inset_0_1px_0_0_rgba(255,255,255,0.07),0_8px_24px_-8px_rgba(0,0,0,0.55)] dark:ring-1 dark:ring-white/12 dark:placeholder:text-slate-500 dark:hover:border-slate-400/55 dark:hover:bg-slate-900/90 dark:focus:border-purple-400/90 dark:focus:bg-slate-950 dark:focus:shadow-[inset_0_0_0_1px_rgba(192,132,252,0.35),0_0_28px_-6px_rgba(168,85,247,0.45)] dark:focus:ring-2 dark:focus:ring-purple-400/35"
               />
             </form>
-            <div className="flex items-center gap-x-4 lg:gap-x-6">
+            <div className="flex shrink-0 items-center gap-x-4  pl-4 sm:gap-x-5 sm:pl-5 lg:gap-x-6 lg:pl-8 dark:border-gray-700">
               <button
                 type="button"
-                className="-m-2.5 p-2.5 text-gray-400 hover:text-gray-500 dark:text-gray-400 dark:hover:text-gray-300"
+                className="rounded-lg p-2 text-gray-400 transition hover:bg-gray-100 hover:text-gray-600 dark:hover:bg-gray-800 dark:hover:text-gray-200"
               >
                 <span className="sr-only">View notifications</span>
                 <BellIcon aria-hidden className="size-6" />
               </button>
 
-              <div aria-hidden className="hidden lg:block lg:h-6 lg:w-px lg:bg-gray-200 dark:lg:bg-gray-700" />
+              <div
+                aria-hidden
+                className="hidden h-8 w-px shrink-0 bg-gray-200 lg:block dark:bg-gray-600"
+              />
 
               <div className="relative">
                 <Menu>
-                  <MenuButton className="relative flex items-center rounded-lg outline-offset-2 focus-visible:outline-2 focus-visible:outline-purple-600">
+                  <MenuButton className="relative flex items-center gap-3 rounded-lg py-1.5 pr-2 pl-1 outline-offset-2 focus-visible:outline-2 focus-visible:outline-purple-600">
                     <span className="absolute -inset-1.5" />
                     <span className="sr-only">Open user menu</span>
                     <img
                       alt=""
                       src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=2&w=256&h=256&q=80"
-                      className="size-8 rounded-full bg-gray-50 outline -outline-offset-1 outline-black/5 dark:bg-gray-800 dark:outline-white/10"
+                      className="size-8 shrink-0 rounded-full bg-gray-50 outline -outline-offset-1 outline-black/5 dark:bg-gray-800 dark:outline-white/10"
                     />
-                    <span className="hidden lg:flex lg:items-center">
-                      <span aria-hidden className="ml-4 text-sm/6 font-semibold text-gray-900 dark:text-gray-100">
+                    <span className="hidden items-center gap-2 lg:flex">
+                      <span aria-hidden className="text-sm/6 font-semibold text-gray-900 dark:text-gray-100">
                         Tom Cook
                       </span>
-                      <ChevronDownIcon aria-hidden className="ml-2 size-5 text-gray-400" />
+                      <ChevronDownIcon aria-hidden className="size-5 shrink-0 text-gray-400" />
                     </span>
                   </MenuButton>
                   <MenuItems
