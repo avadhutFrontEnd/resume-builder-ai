@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+/* Class-based dark mode: add `class="dark"` on `<html>` (ThemeProvider does this). */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* App theme: purple accent for primary actions, links, and focus rings (use Tailwind `purple-*` utilities). */
+@theme {
+  --font-sans: InterVariable, ui-sans-serif, system-ui, sans-serif;
+  --font-sans--font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+}

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en" class="h-full bg-gray-50 scheme-light dark:bg-gray-950 dark:scheme-dark">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="https://rsms.me/inter/inter.css" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>resume-builder</title>
+    <script>
+      try {
+        var k = 'resume-builder-theme'
+        var t = localStorage.getItem(k)
+        var dark =
+          t === 'dark' ||
+          ((t === 'system' || t === null) && window.matchMedia('(prefers-color-scheme: dark)').matches)
+        if (t === 'light') dark = false
+        if (dark) document.documentElement.classList.add('dark')
+        else document.documentElement.classList.remove('dark')
+        document.documentElement.style.colorScheme = dark ? 'dark' : 'light'
+      } catch (_) {}
+    </script>
+  </head>
+  <body class="h-full font-sans antialiased text-gray-900 dark:text-gray-100">
+    <div id="root" class="h-full"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

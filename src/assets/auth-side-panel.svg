@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1200" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="authBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#581c87"/>
+      <stop offset="50%" stop-color="#7e22ce"/>
+      <stop offset="100%" stop-color="#6b21a8"/>
+    </linearGradient>
+    <linearGradient id="authGlow" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1200" fill="url(#authBg)"/>
+  <circle cx="120" cy="200" r="220" fill="url(#authGlow)"/>
+  <circle cx="700" cy="900" r="280" fill="#ffffff" fill-opacity="0.06"/>
+  <path
+    fill="#ffffff"
+    fill-opacity="0.08"
+    d="M480 360H280a40 40 0 0 0-40 40v400a40 40 0 0 0 40 40h400a40 40 0 0 0 40-40V480L520 360h-40zm0 80l80 80h-80v-80zM340 520h280v40H340v-40zm0 100h280v40H340v-40zm0 100h200v40H340v-40z"
+  />
+</svg>
